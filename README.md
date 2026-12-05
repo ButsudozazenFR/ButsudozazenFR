@@ -6,7 +6,7 @@ Mon principal objectif est de cultiver l’esprit avec les moyens d’aujourd’
 
 Voici les outils numériques que j’utilise au quotidien :
 - 🖥 linux (pc et serveur : Arch + Lxqt + Quicktile)
-- 🤖 assistant IA personnel confidentiel (Swival + Proton Pass CLI + LifeOS + provider Phala + Obsidian)
+- 🤖 assistant IA personnel confidentiel (Swival + Proton Pass CLI + providers [GreenPT](https://greenpt.com) et [Privatemode](https://www.privatemode.ai/)+ Obsidian)
 - 🌐 site web auto-hébergé (serveur Caddy + Obsidian)
 - 📚 bibliothèque numérique (IA OCR + Obsidian)
 - 📖 index personnel de livres (Obsidian).
